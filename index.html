@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>رَشفة | Coffee & More</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="header">
+
+        <div class="container nav">
+
+            <a href="#home" class="logo">
+                <img src="images/logo.png" alt="شعار رَشفة">
+                رَشفة
+                <span>COFFEE & MORE</span>
+            </a>
+
+            <nav>
+                <a href="#home">الرئيسية</a>
+                <a href="#about">عن رَشفة</a>
+                <a href="#menu">القائمة</a>
+                <a href="#offers">العروض</a>
+                <a href="#contact">تواصل معنا</a>
+            </nav>
+
+            <a href="#order" class="nav-button">
+                اطلب الآن
+            </a>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+
+    <main>
+
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+
+                <p class="small-title">WELCOME TO RASHFA</p>
+
+                <h1>
+                    كل لحظة<br>
+                    إلها <span>رَشفة.</span>
+                </h1>
+
+                <p>
+                    قهوة تُحضّر بحب، ومشروبات ترافق
+                    تفاصيل يومك الصغيرة.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#menu" class="main-button">
+                        اكتشف القائمة
+                    </a>
+
+                    <a href="#about" class="main-button">
+                        عن رَشفة
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+
+                <img src="images/hero-coffee.jpg" alt="Rashfa Coffee">
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ABOUT ================= -->
+
+        <section id="about" class="about section">
+
+            <div class="container about-grid">
+
+                <div class="about-image">
+
+                    <img src="images/about.jpg" alt="Coffee">
+
+                </div>
+
+                <div class="about-text">
+
+                    <p class="section-small"></p>
+
+                    <h2>
+                        أكثر من مجرد
+                        <span>فنجان قهوة.</span>
+                    </h2>
+
+                    <p>
+                        في رَشفة، نؤمن أن القهوة ليست مجرد مشروب.
+                        هي بداية صباح، استراحة من يوم طويل،
+                        أو جلسة جميلة مع شخص نحبه.
+                    </p>
+
+                    <p>
+                        لذلك نصنع مشروباتنا بعناية،
+                        ونختار مكوناتنا لنقدم لك تجربة
+                        تستحق أن تتكرر.
+                        </p>
+
+                    <a href="#menu" class="text-link">
+                        اكتشفي مشروباتنا ←
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CATEGORIES ================= -->
+
+        <section class="categories">
+
+            <div class="container category-grid">
+
+                <div class="category-box">
+                    <div class="category-icon">☕</div>
+                    <h3>قهوة ساخنة</h3>
+                    <p>نكهات دافئة لبداية أجمل.</p>
+                </div>
+
+                <div class="category-box">
+                    <div class="category-icon">🧊</div>
+                    <h3>قهوة باردة</h3>
+                    <p>انتعاشك يبدأ من أول رشفة.</p>
+                </div>
+
+                <div class="category-box">
+                    <div class="category-icon">🥐</div>
+                    <h3>حلويات</h3>
+                    <p>تفاصيل صغيرة بطعم كبير.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= MENU ================= -->
+
+        <section id="menu" class="menu">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="section-small">OUR MENU</p>
+
+                    <h2>
+                        اختاري <span>رَشفتك.</span>
+                    </h2>
+
+                    <p>
+                        من القهوة الكلاسيكية إلى مشروباتنا المميزة.
+                    </p>
+
+                </div>
+
+
+                <!-- MENU BUTTONS -->
+
+                <div class="menu-buttons">
+
+                    <button onclick="showMenu('hot')">
+                        ساخنة
+                    </button>
+
+                    <button onclick="showMenu('cold')">
+                        باردة
+                    </button>
+
+                    <button onclick="showMenu('dessert')">
+                        حلويات
+                    </button>
+
+                </div>
+
+                <!-- HOT MENU -->
+<h3 class="menu-category-title">قهوة ساخنة</h3>
+<div id="hot" class="menu-content">
+
+    <div class="menu-card">
+
+        <img src="images/espresso.jpg" alt="Espresso">
+
+        <div>
+            <h3>Espresso</h3>
+            <p>قهوة إسبريسو غنية ومركزة.</p>
+            <strong>2.50$</strong>
+        </div>
+
+    </div>
+
+
+    <div class="menu-card">
+
+        <img src="images/cappuccino.jpg" alt="Cappuccino">
+
+        <div>
+            <h3>Cappuccino</h3>
+            <p>إسبريسو مع حليب ورغوة ناعمة.</p>
+            <strong>3.50$</strong>
+        </div>
+
+    </div>
+
+
+    <div class="menu-card">
+
+        <img src="images/latte.jpg" alt="Latte">
+
+        <div>
+            <h3>Caffè Latte</h3>
+            <p>قهوة ناعمة مع حليب كريمي.</p>
+            <strong>3.75$</strong>
+        </div>
+
+    </div>
+
+
+    <div class="menu-card">
+
+        <span class="discount">خصم</span>
+
+        <img src="images/mocha.jpg" alt="Mocha">
+
+        <div>
+            <h3>Mocha</h3>
+            <p>قهوة مع الشوكولاتة والحليب.</p>
+
+            <strong>
+                <del>4.00$</del>
+                3.20$
+            </strong>
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- COLD MENU -->
+<h3 class="menu-category-title">قهوة باردة</h3>
+<div id="cold" class="menu-content">
+
+    <div class="menu-card">
+
+        <img src="images/iced-latte.jpg" alt="Iced Latte">
+
+        <div>
+            <h3>Iced Latte</h3>
+            <p>إسبريسو وحليب بارد مع الثلج.</p>
+            <strong>4.00$</strong>
+        </div>
+
+    </div>
+
+
+    <div class="menu-card">
+
+        <img src="images/iced-mocha.jpg" alt="Iced Mocha">
+
+        <div>
+            <h3>Iced Mocha</h3>
+            <p>مزيج بارد من القهوة والشوكولاتة.</p>
+            <strong>4.50$</strong>
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- DESSERT MENU -->
+<h3 class="menu-category-title">حلويات</h3>
+<div id="dessert" class="menu-content">
+
+    <div class="menu-card">
+
+        <img src="images/croissant.jpg" alt="Croissant">
+
+        <div>
+            <h3>Croissant</h3>
+            <p>كرواسون طازج وهش.</p>
+            <strong>2.75$</strong>
+        </div>
+
+    </div>
+
+
+    <div class="menu-card">
+
+        <img src="images/cookie.jpg" alt="Cookie">
+
+        <div>
+            <h3>Chocolate Cookie</h3>
+            <p>كوكيز بالشوكولاتة.</p>
+            <strong>2.50$</strong>
+        </div>
+
+    </div>
+
+
+    <div class="menu-card">
+
+        <img src="images/cheesecake.jpg" alt="Cheesecake">
+
+        <div>
+            <h3>Cheesecake</h3>
+            <p>تشيزكيك كريمي وناعم.</p>
+            <strong>4.50$</strong>
+        </div>
+
+    </div>
+
+</div>
+
+
+        <!-- ================= SPECIAL OFFER ================= -->
+
+        <section id="offers" class="offer">
+
+            <div class="container offer-content">
+
+                <div>
+
+                    <p class="section-small">
+                        RASHFA SPECIAL
+                    </p>
+
+                    <h2>
+                        رَشفتك اليوم<br>
+                        <span>على حسابنا.</span>
+                    </h2>
+
+                    <p>
+                        اطلب أي مشروب بارد واحصل على
+                        قطعة كوكيز <strong>مجانًا</strong>.
+                        </p>
+
+                    <a href="#order" class="main-button">
+                        اطلب العرض
+                    </a>
+
+                </div>
+
+                <div class="offer-image">
+
+                    <img  src="images/offer.jpg" alt="Special Offer">
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= ORDER ================= -->
+
+        <section id="order" class="order section">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <p class="section-small">
+                        ORDER NOW
+                    </p>
+
+                    <h2>
+                        خلي رَشفتك
+                        <span>جاهزة.</span>
+                    </h2>
+
+                </div>
+
+
+                <form id="orderForm" class="order-form">
+
+                    <div class="form-group">
+
+                        <label for="name">
+                            الاسم
+                        </label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            placeholder="اكتب اسمك"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="drink">
+                            اختر طلبك
+                        </label>
+
+                        <select id="drink">
+
+                            <option>Espresso</option>
+                            <option>Cappuccino</option>
+                            <option>Latte</option>
+                            <option>Mocha</option>
+                            <option>Iced Latte</option>
+                            <option>Iced Mocha</option>
+                        
+                          
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="size">
+                            الحجم
+                        </label>
+
+                        <select id="size">
+
+                            <option>Small</option>
+                            <option>Medium</option>
+                            <option>Large</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="notes">
+                            ملاحظات
+                        </label>
+
+                        <textarea
+                            id="notes"
+                            placeholder="أي ملاحظات على الطلب؟"
+                        ></textarea>
+
+                    </div>
+
+
+                    <button type="submit" class="main-button">
+                        تأكيد الطلب
+                    </button>
+
+                    <p id="message"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CONTACT ================= -->
+
+        <section id="contact" class="contact">
+
+            <div class="container contact-grid">
+
+                <div>
+
+                    <p class="section-small">
+                        VISIT RASHFA
+                    </p>
+
+                    <h2>
+                        ننتظرك
+                        <span>بفنجان.</span>
+                    </h2>
+                    <p>
+    تعال وخلي رَشفة تكون جزءًا من يومك.
+</p>
+
+<div class="contact-info">
+
+    <div>
+        <strong>📍 الموقع</strong>
+        <p>حماة، سوريا</p>
+    </div>
+
+    <div>
+        <strong>🕐 ساعات العمل</strong>
+        <p>يوميًا من 9:00 صباحًا حتى 11:00 مساءً</p>
+    </div>
+
+    <div>
+        <strong>📞 الهاتف</strong>
+        <p>+963 999 123 456</p>
+    </div>
+
+</div>
+</div>
+
+    </div>
+
+</section>
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="container footer-content">
+
+        <div class="footer-logo">
+            رَشفة
+            <span>COFFEE & MORE</span>
+        </div>
+
+        <div class="footer-links">
+            <a href="#home">الرئيسية</a>
+            <a href="#about">عن رَشفة</a>
+            <a href="#menu">القائمة</a>
+            <a href="#offers">العروض</a>
+            <a href="#contact">تواصل معنا</a>
+        </div>
+
+        <p>
+            © 2026 Rashfa Coffee
+        </p>
+
+    </div>
+
+</footer>
+
+</main>
+<script src="script.js"></script>
+
+</body>
+
+</html>
+
+    
+        
